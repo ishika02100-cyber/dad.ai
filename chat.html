@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dad.ai | Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-shapes" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">dad.ai</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        &#9776;
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="story.html">Story</a>
+        <a href="ethics.html">Ethics &amp; Safety</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="auth.html">Sign Up / Login</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="dashboard.html">Back to hub</a>
+        <a class="btn primary" href="voice.html">Voice profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="private-shell">
+    <aside class="side-nav">
+      <h3>Spaces</h3>
+      <a class="active" href="chat.html">Chat</a>
+      <a href="dashboard.html">Chat hub</a>
+      <a href="voice.html">Voice profile</a>
+      <a href="settings.html">Settings &amp; data</a>
+      <a href="history.html">Chat history</a>
+    </aside>
+
+    <section class="chat-thread">
+      <div class="chat-header">
+        <div>
+          <h3>Dad</h3>
+          <p>Calm • Reassuring • Always here</p>
+        </div>
+        <span class="mood">💙</span>
+      </div>
+      <div class="chat-body">
+        <div class="chat-bubble incoming">
+          <span class="mood">🌙</span>
+          Tumhara din heavy lag raha hai? Batao, main sun raha hoon.
+        </div>
+        <div class="chat-bubble outgoing">
+          Haan. Work pressure aur personal cheezein sab ek saath aa gayi.
+        </div>
+        <div class="chat-bubble incoming">
+          <span class="mood">🤍</span>
+          Theek hai. Chalo ek chhota sa pause lete hain. Ek saans, phir dusra. Tumhe akela mehsoos nahi hona chahiye.
+        </div>
+        <div class="chat-bubble outgoing">
+          Thanks. Aapke words se thoda safe feel hota hai.
+        </div>
+        <div class="chat-bubble incoming">
+          <span class="mood">💫</span>
+          Main hamesha yahin hoon. Ek cheez jo tum aaj apne liye kar sakte ho?
+        </div>
+        <div class="typing-indicator" aria-label="dad.ai is typing">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div class="chat-input">
+        <input type="text" placeholder="Type your message" />
+        <button class="send-btn thinking" aria-label="Send message">➤</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>dad.ai</strong>
+      <p>AI companionship rooted in empathy, privacy, and trust.</p>
+    </div>
+    <div>
+      <p>© 2024 dad.ai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

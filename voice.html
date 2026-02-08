@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dad.ai | Voice Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-shapes" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">dad.ai</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        &#9776;
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="story.html">Story</a>
+        <a href="ethics.html">Ethics &amp; Safety</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="auth.html">Sign Up / Login</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="dashboard.html">Back to hub</a>
+        <a class="btn primary" href="chat.html">Open chat</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="private-shell">
+    <aside class="side-nav">
+      <h3>Spaces</h3>
+      <a href="chat.html">Chat</a>
+      <a href="dashboard.html">Chat hub</a>
+      <a class="active" href="voice.html">Voice profile</a>
+      <a href="settings.html">Settings &amp; data</a>
+      <a href="history.html">Chat history</a>
+    </aside>
+
+    <section class="chat-thread">
+      <h2>Voice profile setup</h2>
+      <p class="lead">Upload samples only with explicit consent. You can delete them anytime.</p>
+      <div class="voice-card form-grid">
+        <label>Upload voice sample (optional)
+          <input type="file" />
+        </label>
+        <label>Consent statement
+          <textarea rows="3" placeholder="I confirm I have explicit consent to use this voice sample."></textarea>
+        </label>
+        <div class="voice-actions">
+          <button class="btn primary" type="button">Preview generated voice</button>
+          <button class="btn ghost" type="button">Delete voice profile</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>dad.ai</strong>
+      <p>AI companionship rooted in empathy, privacy, and trust.</p>
+    </div>
+    <div>
+      <p>© 2024 dad.ai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

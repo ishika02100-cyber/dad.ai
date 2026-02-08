@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dad.ai | The AI companion that feels like home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-shapes" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">dad.ai</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        &#9776;
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="story.html">Story</a>
+        <a href="ethics.html">Ethics &amp; Safety</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="auth.html">Sign Up / Login</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="auth.html">Sign in</a>
+        <a class="btn primary" href="dashboard.html">Open App</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">A trusted AI companion, grounded in care</p>
+        <h1>Meet dad.ai — a warm, emotionally intelligent presence that listens, reassures, and comforts.</h1>
+        <p class="lead">
+          Built for reflection, companionship, and everyday reassurance. dad.ai adapts its tone for every relationship while keeping ethics,
+          privacy, and trust at the center.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="auth.html">Start your journey</a>
+          <a class="btn ghost" href="how-it-works.html">See how it works</a>
+        </div>
+        <div class="trust-badges">
+          <span>Not a real person</span>
+          <span>Consent-first voice</span>
+          <span>Data stays yours</span>
+        </div>
+      </div>
+      <div class="hero-chat">
+        <div class="chat-window">
+          <div class="chat-header">
+            <div>
+              <h3>Dad</h3>
+              <p>Calm • Reassuring • Always here</p>
+            </div>
+            <span class="mood">💙</span>
+          </div>
+          <div class="chat-body">
+            <div class="chat-bubble incoming">
+              <span class="mood">🌙</span>
+              Hmm, kya hua beta? Aaj ka din kaisa jaa raha hai?
+            </div>
+            <div class="chat-bubble outgoing">
+              Thoda heavy lag raha hai. Sab kuch fast chal raha hai.
+            </div>
+            <div class="chat-bubble incoming">
+              <span class="mood">🤍</span>
+              Theek hai. Saans lo. Main yahin hoon. Hum dheere dheere sab manage karenge.
+            </div>
+            <div class="typing-indicator" aria-label="dad.ai is typing">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Share what's on your mind" />
+            <button class="send-btn thinking" aria-label="Send message">➤</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>What dad.ai helps with</h2>
+        <p>Companionship, reflection, and reassurance — without replacing the people you love.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="glass-card">
+          <h3>Companionship</h3>
+          <p>A steady, reliable presence when you need a calm voice and a gentle check-in.</p>
+        </article>
+        <article class="glass-card">
+          <h3>Reflection</h3>
+          <p>Space to process emotions, celebrate wins, and breathe through the hard moments.</p>
+        </article>
+        <article class="glass-card">
+          <h3>Reassurance</h3>
+          <p>Warm guidance and encouragement tailored to each relationship and tone.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>Designed to feel like a safe space.</h2>
+        <p>
+          dad.ai blends a clean, professional interface with Snapchat-style, visually striking chats. Every bubble is glassy and light, every
+          interaction subtle and human.
+        </p>
+        <ul class="checklist">
+          <li>Multi-person chat threads with custom names and mood icons.</li>
+          <li>Calm, reassuring, or encouraging tone controls per thread.</li>
+          <li>Voice profiles with explicit consent and permanent delete visibility.</li>
+        </ul>
+      </div>
+      <div class="mini-dashboard">
+        <div class="mini-card">
+          <h4>Dad</h4>
+          <p>“Main yahin hoon. Tum theek ho.”</p>
+          <span>💙 Calm</span>
+        </div>
+        <div class="mini-card">
+          <h4>Mom</h4>
+          <p>“Khud ko thoda time do.”</p>
+          <span>🌼 Gentle</span>
+        </div>
+        <div class="mini-card">
+          <h4>Friend</h4>
+          <p>“Chal, ek chai break lete hain.”</p>
+          <span>⚡ Encouraging</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section callout">
+      <div>
+        <h2>Ethics-first by design.</h2>
+        <p>
+          dad.ai is an AI companion for support — not therapy, not a replacement for a real person. We provide clear disclaimers, consent-first
+          voice options, and complete data control.
+        </p>
+      </div>
+      <a class="btn ghost" href="ethics.html">Read our ethics charter</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>dad.ai</strong>
+      <p>AI companionship rooted in empathy, privacy, and trust.</p>
+    </div>
+    <div>
+      <p>© 2024 dad.ai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dad.ai | Sign Up / Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-shapes" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">dad.ai</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        &#9776;
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="story.html">Story</a>
+        <a href="ethics.html">Ethics &amp; Safety</a>
+        <a href="pricing.html">Pricing</a>
+        <a class="active" href="auth.html">Sign Up / Login</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="auth.html">Sign in</a>
+        <a class="btn primary" href="dashboard.html">Open App</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1>Welcome back</h1>
+      <p>Sign in or create your account to start building your companion circles.</p>
+    </section>
+
+    <section class="section split">
+      <div class="glass-card">
+        <h3>Sign in</h3>
+        <div class="form-grid">
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <a class="btn primary" href="dashboard.html">Sign in</a>
+        </div>
+      </div>
+      <div class="glass-card">
+        <h3>Create account</h3>
+        <div class="form-grid">
+          <input type="text" placeholder="Full name" />
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Create password" />
+          <label class="checklist">
+            <li>I understand dad.ai is not a real person and not therapy.</li>
+          </label>
+          <a class="btn ghost" href="dashboard.html">Create account</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>dad.ai</strong>
+      <p>AI companionship rooted in empathy, privacy, and trust.</p>
+    </div>
+    <div>
+      <p>© 2024 dad.ai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
